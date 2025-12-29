@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Form: để tạo biểu mẫu thao tác với các dữ liệu -->
+     <form action="" method="post">
+     <!-- Thẻ input: Tạo những ô người dùng nhập dữ liệu -->
+      <!-- type: xác định kiểu dữ liệu -->
+       <!-- placeholder: chữ mờ làm mẫu để người ta nhập tương tự -->
+        <!-- required: bắt buộc phải dùng nhập dữ liệu vào ô input đó -->
+         <!-- readonly: Chỉ đọc -->
+          <!-- value: xét dữ liệu cho ô input -->
+       <div>
+            <lable for="userName">Tên người dùng:</lable>
+            <input type="text" placeholder="Nhập tên người dùng" maxlength="10" minlength="2" name="userName" id="userName"/>
+        </div>
+       <br>
+       <div>Tuổi: <input type="number" min="0" max="100" name="number"/> </div>
+       <br>
+       <div>Email: <input type="mail" /></div>
+       <br>
+       <div>Chọn màu yêu thích: <input type="color"/></div>
+       <br>
+       <div>Ngày tháng năm sinh: <input type="date"/></div>
+       <br>
+       <div>Mật khẩu: <input type="password"/></div>
+
+       <textarea name="" id="" cols="25" placeholder="Nhập miêu tả"></textarea>
+
+       <div>
+        <lable for="nam">Nam</lable>
+        <input type="radio" id="nam" name="gioiTinh" value="nam"/>
+        <lable for="nữ">Nữ</lable>
+        <input type="radio" id="nữ" name="gioiTinh" value="nữ"/>
+       </div>
+       <div>
+        <lable for="namCheckbox">Nam</lable>
+        <input type="checkbox" id="namCheckbox" name="gioiTinh" value="nam"/>
+        <lable for="nữCheckbox">Nữ</lable>
+        <input type="checkbox" id="nữCheckbox" name="gioiTinh" value="nữ"/>
+       </div>
+  
+
+       <!-- select, option -->
+        <div>
+
+            <select name="ciTy" id="ciTy">
+                <option value="">Hà Nội</option>
+                <option value="">Ninh Bình</option>
+                <option value="">Bắc Giang</option>
+            </select>
+        </div>
+     <button type="submit">SUBMIT</button>
+
+     </form>
+</body>
+</html>
